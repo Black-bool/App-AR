@@ -454,6 +454,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5255635025604602849}
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6249033246160908334}
   m_SourcePrefab: {fileID: 100100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
 --- !u!4 &7340969138135958741 stripped
 Transform:
@@ -634,7 +637,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b309761041ee54265b7f9a8c0f373dab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_ObjectPlaneTranslationMode: 2
+  m_ObjectPlaneTranslationMode: 0
   m_EnablePlaneClassificationFilter: 0
   m_PlaneClassificationsList: 
   m_PlaneClassifications: 0
@@ -652,8 +655,22 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7340969138136062197}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ddba7fe6c52b82f4bbf4a05dd1965d98, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ARParentAnchor
+--- !u!114 &6249033246160908334
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7340969138136062197}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92521eee54b8d894bbd8ccda87b30fac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ARClampToPlan
+  maxDistanceFromCamera: 2.5
+  extraEdgePadding: 0.02

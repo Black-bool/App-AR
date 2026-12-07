@@ -470,6 +470,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
       insertIndex: -1
       addedObject: {fileID: -6722278292916882597}
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 814930968971819013}
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3415178850763646432}
   m_SourcePrefab: {fileID: 100100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
 --- !u!4 &7340969138135958741 stripped
 Transform:
@@ -555,10 +561,34 @@ MonoBehaviour:
       m_Calls: []
   m_SelectEntered:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: ARSmartAnchor, Assembly-CSharp
+        m_MethodName: DetachAnchor
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_SelectExited:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: ARSmartAnchor, Assembly-CSharp
+        m_MethodName: AttachAnchor
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_FirstFocusEntered:
     m_PersistentCalls:
       m_Calls: []
@@ -650,7 +680,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b309761041ee54265b7f9a8c0f373dab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_ObjectPlaneTranslationMode: 2
+  m_ObjectPlaneTranslationMode: 0
   m_EnablePlaneClassificationFilter: 0
   m_PlaneClassificationsList: 
   m_PlaneClassifications: 0
@@ -673,3 +703,35 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddba7fe6c52b82f4bbf4a05dd1965d98, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ARParentAnchor
+--- !u!114 &814930968971819013
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7340969138136062197}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92521eee54b8d894bbd8ccda87b30fac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ARClampToPlan
+  maxDistanceFromCamera: 2.5
+  extraEdgePadding: 0.02
+--- !u!114 &3415178850763646432
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7340969138136062197}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b7856e7de0b7684a9518b3fe1aad51a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ARWallCollisionBlocker
+  wallLayerMask:
+    serializedVersion: 2
+    m_Bits: 64
+  objectRadius: 0.3
+  checkHeightOffset: 0.3
+  wallBuffer: 0.05
