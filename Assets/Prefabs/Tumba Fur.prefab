@@ -373,6 +373,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tumba Fur
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -457,6 +461,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6249033246160908334}
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -810000000000000004}
   m_SourcePrefab: {fileID: 100100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
 --- !u!4 &7340969138135958741 stripped
 Transform:
@@ -674,3 +681,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ARClampToPlan
   maxDistanceFromCamera: 2.5
   extraEdgePadding: 0.02
+--- !u!114 &-810000000000000004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7340969138136062197}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c48d832241ec40d8a9b01c7efbd6510e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ARObjectShadowReceiver
+  shadowMaterial: {fileID: 2100000, guid: 3a251c01cf09494d8b6862ecac2e984a, type: 2}
+  planeSizeMultiplier: 8
+  footprintCutoutScale: 0.98
+  planeHeightOffset: 0.005
+  occlusionDepthBias: 0.05
+  minimumHalfExtent: 0.05

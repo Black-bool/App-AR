@@ -299,6 +299,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Big Sofa
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -380,9 +384,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2017499759316598390}
-    - targetCorrespondingSourceObject: {fileID: 100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 7183497544050128134}
   m_SourcePrefab: {fileID: 100100000, guid: 3929a797264cb9340b899ad91734b9bc, type: 3}
 --- !u!4 &7340969138135958741 stripped
 Transform:
@@ -586,20 +587,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddba7fe6c52b82f4bbf4a05dd1965d98, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ARParentAnchor
---- !u!114 &7183497544050128134
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7340969138136062197}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 92521eee54b8d894bbd8ccda87b30fac, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ARClampToPlan
-  maxDistanceFromCamera: 2.5
-  extraEdgePadding: 0.02
 --- !u!1001 &7432163484692073875
 PrefabInstance:
   m_ObjectHideFlags: 0
