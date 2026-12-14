@@ -19,7 +19,6 @@ public class ARPlaneFilter : MonoBehaviour
         m_PlaneManager = GetComponent<ARPlaneManager>();
     }
 
-    // Chạy ở LateUpdate để đồng bộ sau khi ARTemplateMenuManager cập nhật hiệu ứng mờ viền
     void LateUpdate()
     {
         if (m_PlaneManager == null) return;
@@ -42,12 +41,12 @@ public class ARPlaneFilter : MonoBehaviour
         if (plane.subsumedBy != null)
             return false;
 
-        // 1. Lọc bỏ tường dọc hoặc mặt phẳng nghiêng do lệch cảm biến
+        // Lọc bỏ tường dọc hoặc mặt phẳng nghiêng do lệch cảm biến
         float upDot = Vector3.Dot(plane.normal, Vector3.up);
         if (upDot < minUpAlignment)
             return false;
 
-        // 2. Lọc bỏ các đồ vật nhỏ nằm trên bàn/sàn dựa theo diện tích (rộng x dài)
+        // Lọc bỏ các đồ vật nhỏ nằm trên bàn/sàn dựa theo diện tích (rộng x dài)
         float area = plane.size.x * plane.size.y;
         if (area < minPlaneArea)
             return false;

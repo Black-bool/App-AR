@@ -52,9 +52,6 @@ public class ARScanStateController : MonoBehaviour
         if (placementSystemRoot != null) placementSystemRoot.SetActive(true);
     }
 
-    /// <summary>
-    /// Gắn hàm này vào nút UI "Hoàn tất / Khóa sàn" sau khi đã đặt đồ xong.
-    /// </summary>
     public void SetPlanesLocked(bool lockPlanes)
     {
         _isLocked = lockPlanes;

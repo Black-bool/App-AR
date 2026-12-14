@@ -3,22 +3,15 @@ using UnityEngine.Rendering;
 using UnityEngine.XR.ARFoundation;
 using UnityEngine.XR.ARSubsystems;
 
-/// <summary>
-/// Creates a separate mesh that receives virtual shadows for a detected AR plane.
-/// Add this component to the prefab assigned to ARPlaneManager.planePrefab.
-/// </summary>
+
 [DisallowMultipleComponent]
 [RequireComponent(typeof(ARPlane), typeof(MeshFilter))]
 public class ARShadowPlaneReceiver : MonoBehaviour
 {
-    [Header("Shadow receiver")]
-    [Tooltip("Transparent shadow-only material used by this receiver.")]
     [SerializeField] private Material shadowMaterial;
 
-    [Tooltip("Depth-only bias toward the camera, in metres. It avoids AR depth occlusion without moving the shadow off the real surface.")]
     [SerializeField, Range(0f, 0.2f)] private float occlusionDepthBias = 0.05f;
 
-    [Tooltip("Only create visible shadow receivers for planes at least this large, in square metres.")]
     [SerializeField, Min(0f)] private float minPlaneArea = 0.2f;
 
     private ARPlane arPlane;
@@ -42,7 +35,6 @@ public class ARShadowPlaneReceiver : MonoBehaviour
         if (arPlane == null || sourceMeshFilter == null || receiverMeshFilter == null || receiverRenderer == null)
             return;
 
-        // Reuse the ARPlane mesh so the receiver follows changes to the detected boundary.
         Mesh planeMesh = sourceMeshFilter.sharedMesh;
         if (receiverMeshFilter.sharedMesh != planeMesh)
             receiverMeshFilter.sharedMesh = planeMesh;

@@ -50,8 +50,6 @@ public class ARWallPlaneClassifier : MonoBehaviour
         bool isVertical = _arPlane.alignment == PlaneAlignment.Vertical;
         SetLayerRecursively(gameObject, isVertical ? _wallLayer : _defaultLayer);
 
-        // Dùng forceRenderingOff để ẩn lưới mà không xung đột với ARPlaneMeshVisualizer
-        // và vẫn giữ MeshCollider hoạt động bình thường
         bool shouldHide = isVertical && hideWallVisuals;
         if (_meshRenderer != null) _meshRenderer.forceRenderingOff = shouldHide;
         if (_lineRenderer != null) _lineRenderer.forceRenderingOff = shouldHide;

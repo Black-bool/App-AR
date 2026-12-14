@@ -17,7 +17,7 @@ public class ARObjectColorChanger : MonoBehaviour
     public Color[] paletteColors = new Color[]
     {
         Color.red,
-        new Color(1f, 0.5f, 0f), // Cam
+        new Color(1f, 0.5f, 0f),
         Color.yellow,
         Color.green,
         Color.cyan,
@@ -102,7 +102,7 @@ public class ARObjectColorChanger : MonoBehaviour
             }
         }
 
-        // 1. Tạo Panel nền chứa bảng màu
+        // Tạo Panel nền chứa bảng màu
         colorPalettePanel = new GameObject("AutoColorPalettePanel", typeof(RectTransform), typeof(Image), typeof(HorizontalLayoutGroup), typeof(ContentSizeFitter));
         colorPalettePanel.transform.SetParent(targetCanvas, false);
 
@@ -130,7 +130,6 @@ public class ARObjectColorChanger : MonoBehaviour
         fitter.horizontalFit = ContentSizeFitter.FitMode.PreferredSize;
         fitter.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
 
-        // 2. Tạo từng nút màu con theo danh sách paletteColors
         for (int i = 0; i < paletteColors.Length; i++)
         {
             Color targetColor = paletteColors[i];
@@ -153,7 +152,6 @@ public class ARObjectColorChanger : MonoBehaviour
         colorPalettePanel.SetActive(false);
     }
 
-    // Gán hàm này vào sự kiện OnClick() của nút Đổi màu chính
     public void ToggleColorPalette()
     {
         if (colorPalettePanel != null && currentSelectedObject != null)
@@ -162,12 +160,11 @@ public class ARObjectColorChanger : MonoBehaviour
         }
     }
 
-    // Đổi màu cho toàn bộ MeshRenderer của vật thể đang chọn (hỗ trợ cả URP và Standard Shader)
+    // Đổi màu cho toàn bộ MeshRenderer của vật thể đang chọn
     public void ChangeColor(Color newColor)
     {
         if (currentSelectedObject == null) return;
 
-        // Chỉ cần tắt Affordance ở lần đầu tiên vật thể này được đổi màu
         if (!objectBaseColors.ContainsKey(currentSelectedObject))
         {
             foreach (MonoBehaviour comp in currentSelectedObject.GetComponentsInChildren<MonoBehaviour>(true))

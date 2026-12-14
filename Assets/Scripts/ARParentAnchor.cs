@@ -14,10 +14,8 @@ public class ARParentAnchor : MonoBehaviour
     {
         interactable = GetComponent<XRBaseInteractable>();
 
-        // Lưu lại Object Spawner làm cha gốc ngay lúc mới spawn
         spawnerParent = transform.parent;
 
-        // Tắt tự động trả về cha cũ của XRGrabInteractable để tránh xung đột khi xóa Anchor tạm thời
         if (interactable is XRGrabInteractable grabInteractable)
         {
             grabInteractable.retainTransformParent = false;
